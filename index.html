@@ -265,8 +265,8 @@
         </p>
         <div class="cta reveal d3">
           <span>
-            <a class="btn btn-primary magnetic" aria-disabled="true" href="#install">✦ Add to Chrome</a>
-            <span class="soon">Coming to the Chrome Web Store</span>
+            <a class="btn btn-primary magnetic" href="https://github.com/kalebrodriguez/cramb-extension/releases/download/v1.0.0/cramb-1.0.0-chrome.zip">↓ Download for Chrome</a>
+            <span class="soon">v1.0.0 · Firefox &amp; source below</span>
           </span>
           <a class="btn btn-ghost magnetic" href="https://github.com/kalebrodriguez/cramb-extension">View on GitHub →</a>
         </div>
@@ -375,21 +375,36 @@
       <p class="eyebrow reveal">Get started</p>
       <h2 class="reveal d1">Install</h2>
       <div class="install-box reveal d1">
-        <p class="muted-center" style="margin-bottom:22px;">
-          Cramb isn't on the Chrome Web Store or Firefox Add-ons yet. Until then, build
-          it from source and load it as an unpacked extension:
+        <p class="muted-center" style="margin-bottom:24px;">
+          Cramb isn't on the Chrome Web Store or Firefox Add-ons yet — but
+          <strong>v1.0.0</strong> is ready to download and load as an unpacked extension.
         </p>
-        <div class="codewrap">
-          <button class="copy" id="copyBtn">Copy</button>
+
+        <div class="cta" style="justify-content:center; margin-bottom:28px;">
+          <a class="btn btn-primary magnetic" href="https://github.com/kalebrodriguez/cramb-extension/releases/download/v1.0.0/cramb-1.0.0-chrome.zip">↓ Download for Chrome</a>
+          <a class="btn btn-ghost magnetic" href="https://github.com/kalebrodriguez/cramb-extension/releases/download/v1.0.0/cramb-1.0.0-firefox.zip">↓ Download for Firefox</a>
+        </div>
+
+        <ol style="max-width:560px; margin:0 auto; color:var(--muted); font-size:0.95rem; line-height:1.9; padding-left:22px;">
+          <li>Download and <strong>unzip</strong> the file.</li>
+          <li><strong>Chrome:</strong> open <code>chrome://extensions</code>, turn on <strong>Developer mode</strong>, click <strong>Load unpacked</strong>, and select the unzipped folder.</li>
+          <li><strong>Firefox:</strong> open <code>about:debugging</code> → <strong>This Firefox</strong> → <strong>Load Temporary Add-on</strong>, and pick the unzipped <code>manifest.json</code>.</li>
+          <li>Pin Cramb, open <strong>Options</strong>, and add your own AI key (or point it at local Ollama). Your key and reading stay on your device.</li>
+        </ol>
+
+        <details style="max-width:560px; margin:28px auto 0; border-top:1px solid var(--border-subtle); padding-top:18px;">
+          <summary style="cursor:pointer; color:var(--muted); font-size:0.9rem;">Prefer to build from source?</summary>
+          <div class="codewrap" style="margin-top:16px;">
+            <button class="copy" id="copyBtn">Copy</button>
 <pre><code id="code">git clone https://github.com/kalebrodriguez/cramb-extension
 cd cramb-extension
 pnpm install
 pnpm build        # produces .output/chrome-mv3</code></pre>
-        </div>
-        <p class="muted-center" style="margin-top:22px;">
-          Then open <code>chrome://extensions</code>, enable <strong>Developer mode</strong>,
-          click <strong>Load unpacked</strong>, and select the <code>.output/chrome-mv3</code> folder.
-        </p>
+          </div>
+          <p class="muted-center" style="margin-top:16px; font-size:0.9rem;">
+            Then load <code>.output/chrome-mv3</code> as an unpacked extension (steps above).
+          </p>
+        </details>
       </div>
     </section>
   </main>
